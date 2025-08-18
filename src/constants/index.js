@@ -95,8 +95,8 @@ const techStackImgs = [
     imgPath: "/images/logos/react.png",
   },
   {
-    name: "Python Developer",
-    imgPath: "/images/logos/python.svg",
+    name: "Cloud Developer",
+    imgPath: "/images/logos/images.png",
   },
   {
     name: "Backend Developer",
